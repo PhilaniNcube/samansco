@@ -139,7 +139,7 @@ export function FieldStandards() {
 
           <figure className="relative min-bs-[360px] overflow-clip border border-hairline bg-surface-sunken sm:min-bs-[420px] lg:col-span-6 lg:bs-full lg:min-bs-[560px]">
             <Image
-              src="/images/maintenance.jpg"
+              src="/images/manhole.webp"
               alt="Two certified solar field technicians in high-visibility vests, hard hats, and insulated gloves inspecting a commercial solar array and inverter combiner box."
               fill
               sizes="(min-width: 1024px) 48vw, 100vw"
