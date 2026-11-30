@@ -21,7 +21,7 @@ const steps: ChainStep[] = [
     description:
       "Turnkey solar EPC, microgrids, high-voltage substations, and industrial BESS built to rigorous utility engineering standards. Robust generation foundations engineered for 25+ years of active duty.",
     metaLabel: "Output",
-    metaValue: "Grid-connected hardware & substation assets",
+    metaValue: "Grid-connected hardware assets",
     icon: SunMediumIcon,
   },
   {
