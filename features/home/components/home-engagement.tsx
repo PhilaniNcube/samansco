@@ -14,7 +14,7 @@ export function HomeEngagement() {
           actionLabel="Contact Group Headquarters"
           actionHref="/contact"
           image="/images/maintenance-plant-dusk.jpg"
-          imageAlt="Aerial view of a utility-scale solar farm at golden hour across Southern Africa."
+          imageAlt="Aerial view of a utility-scale solar farm at golden hour in Zimbabwe."
           imageClassName="object-top"
         />
       </div>

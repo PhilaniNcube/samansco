@@ -31,8 +31,8 @@ export function Footprint() {
     <Section tone="band" className="border-t border-hairline/60">
       <div className="shell section-y">
         <SectionHeading
-          title="Infrastructure Footprint & Global Impact"
-          description="Headquartered in Harare, Zimbabwe, Samansco Group aligns capital deployment and engineering excellence with internationally accredited sustainability frameworks and regional energy ministries."
+          title="Infrastructure Footprint & Sustainability Impact"
+          description="Headquartered in Harare, Zimbabwe, Samansco Group aligns capital deployment and engineering excellence with internationally accredited sustainability frameworks and national energy authorities."
           className="mbe-10 lg:mbe-12"
         />
 
@@ -66,7 +66,7 @@ export function Footprint() {
 
               <div className="type-body-sm flex flex-wrap items-center justify-between gap-2 py-4 text-muted-foreground">
                 <span>UN COP delegation participant</span>
-                <span className="font-medium text-ink">SADC licensed operator</span>
+                <span className="font-medium text-ink">ZERA licensed operator</span>
               </div>
             </div>
           </div>
@@ -83,7 +83,7 @@ export function Footprint() {
 
             <p className="type-body-md mbs-5 max-w-[65ch] leading-relaxed text-muted-foreground">
               Our vertically integrated divisions drive systemic socio-economic
-              progress across Africa by advancing five primary Sustainable
+              progress across Zimbabwe by advancing five primary Sustainable
               Development Goals through durable grid and clean generation assets.
             </p>
 

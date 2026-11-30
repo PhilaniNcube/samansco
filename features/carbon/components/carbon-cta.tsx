@@ -12,12 +12,13 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import { headOffice } from "@/lib/site";
 
 const contacts = [
   {
     label: "Direct trading line",
-    value: "+263 242 480484",
-    href: "tel:+263242480484",
+    value: headOffice.phone,
+    href: headOffice.phoneHref,
     icon: PhoneIcon,
   },
   {
@@ -44,7 +45,7 @@ export function CarbonCta() {
         <div className="relative overflow-clip border border-white/15 bg-ink px-6 py-10 text-white lg:px-10 lg:py-12">
           <Image
             src="/images/carbon-hero-landscape.jpg"
-            alt="Utility-scale solar array across Southern African savanna at dawn."
+            alt="Utility-scale solar array in Zimbabwe at dawn."
             fill
             sizes="(min-width: 1024px) 90vw, 100vw"
             className="object-cover"
@@ -65,7 +66,7 @@ export function CarbonCta() {
               <p className="type-body-md mbs-4 max-w-[65ch] leading-relaxed text-white/85">
                 Partner with Samansco Carbon to monetize your solar asset
                 attributes, secure long-term renewable certificates, or audit
-                corporate emissions with our Harare and regional advisory teams.
+                corporate emissions with our Harare advisory team.
               </p>
             </div>
 
@@ -82,7 +83,7 @@ export function CarbonCta() {
                     </DialogTitle>
                     <DialogDescription>
                       Engage directly with our environmental markets brokers and
-                      registry practitioners in Harare and Johannesburg.
+                      registry practitioners in Harare.
                     </DialogDescription>
                   </DialogHeader>
 
@@ -116,7 +117,7 @@ export function CarbonCta() {
                   </ul>
 
                   <p className="type-body-sm text-muted-foreground">
-                    Desks: Harare · Johannesburg
+                    Desk: Harare, Zimbabwe
                   </p>
 
                   <DialogFooter>

@@ -11,7 +11,7 @@ import { ValueChain } from "@/features/energy/components/value-chain";
 export const metadata: Metadata = {
   title: "Samansco Energy",
   description:
-    "Samansco Energy is the commercial utility layer of Samansco Group: institutional long-term PPAs, cross-border SAPP wheeling, and Virtual Power Plant aggregation.",
+    "Samansco Energy is the commercial utility layer of Samansco Group: institutional long-term PPAs and SAPP wholesale electricity trading and wheeling in Zimbabwe.",
 };
 
 export default function EnergyPage() {

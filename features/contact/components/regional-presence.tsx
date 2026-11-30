@@ -32,7 +32,7 @@ export function RegionalPresence() {
             id="regional-presence-title"
             className="type-headline-md text-balance text-white"
           >
-            Regional Presence (SADC)
+            Zimbabwe Operations
           </h2>
         </div>
       </div>

@@ -39,10 +39,11 @@ const steps: ChainStep[] = [
       "24/7 SCADA data streams and automated telemetry feed live, tamper-proof generation figures into audit databases without manual estimates, preserving absolute baseline integrity.",
     parameterLabel: "Verification integrity",
     parameterValue: "Zero-discrepancy inverter audit log",
-    image: "/images/eastron-sdm630-energy-meter.webp",
+    image: "/images/solar-lights.jpeg",
     imageAlt:
-      "Eastron SDM630-Modbus V2 three-phase revenue meter capturing Class 0.2 generation telemetry.",
-    plate: "light",
+      "Smart Metering devices powering rural and peri-urban communities across Zimbabwe.",
+    plate: "cover",
+    imageClassName: "object-top object-cover",
   },
   {
     step: "Step 3",
@@ -54,7 +55,7 @@ const steps: ChainStep[] = [
     parameterValue: "Evident & international account direct push",
     image: "/images/carbon.jpg",
     imageAlt:
-      "Utility-scale solar array across Southern Africa generating verified environmental attributes.",
+      "Utility-scale solar array in Zimbabwe generating verified environmental attributes.",
     plate: "cover",
   },
 ];
@@ -74,7 +75,7 @@ export function CarbonValueChain() {
         <div className="mbe-10 max-w-3xl">
           <SectionHeading
             title="How Proven Solar Infrastructure Generates Verifiable Environmental Value"
-            description="Unlike speculative carbon brokers, Samansco Carbon's environmental commodities are backed by tangible, physically engineered assets operating across Southern Africa."
+            description="Unlike speculative carbon brokers, Samansco Carbon's environmental commodities are backed by tangible, physically engineered assets operating across Zimbabwe."
           />
         </div>
 

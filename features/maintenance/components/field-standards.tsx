@@ -152,7 +152,7 @@ export function FieldStandards() {
             <figcaption className="absolute inset-x-0 inset-be-0 p-6 text-white lg:p-8">
               <p className="type-headline-sm max-w-md text-white">
                 Rapid Intervention Crews on Standby across Harare, Bulawayo
-                &amp; Regional Corridors.
+                &amp; Nationwide.
               </p>
             </figcaption>
           </figure>

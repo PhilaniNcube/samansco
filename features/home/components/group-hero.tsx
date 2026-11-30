@@ -11,7 +11,7 @@ export function GroupHero() {
       scrim="cinematic"
       gridVariant="vooma"
       title="The Future of Power, Delivered."
-      description="Vertically integrated solar engineering, commercial power trading, asset stewardship, and verified carbon markets across Southern Africa."
+      description="Vertically integrated solar engineering, commercial power trading, asset stewardship, and verified carbon markets in Zimbabwe."
       actions={
         <HeroSplitAction
           href="#operating-companies"

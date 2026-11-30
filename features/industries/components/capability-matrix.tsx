@@ -32,12 +32,12 @@ const capabilities: Capability[] = [
     tab: "Supply",
     title: "Solar Equipment Supply & Technical Distribution",
     description:
-      "Wholesale distribution and direct factory warranty coordination across Southern Africa for top-tier international manufacturers.",
+      "Wholesale distribution and direct factory warranty coordination across Zimbabwe for top-tier international manufacturers.",
     bullets: [
       "Tier-1 monocrystalline PV modules, high-capacity Gel & Lithium BESS storage banks.",
       "Commercial hybrid & utility grid-tie inverters, industrial MPPT charge controllers.",
       "Certified balance of system (BOS) switchgear, surge suppression, and structural racking.",
-      "Harare central warehousing with regional SADC logistics clearing capabilities.",
+      "Harare central warehousing with nationwide logistics and rapid site dispatch.",
     ],
     assurance: "Tier-1 supply chain assurance",
     icon: PackageIcon,
@@ -82,7 +82,7 @@ const capabilities: Capability[] = [
     accent: "brand",
     image: "/images/carbon-hero-landscape.jpg",
     imageAlt:
-      "Ground-mounted solar array deployed across rural Southern African terrain.",
+      "Ground-mounted solar array deployed across rural Zimbabwean terrain.",
   },
 ];
 

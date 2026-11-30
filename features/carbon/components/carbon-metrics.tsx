@@ -35,9 +35,9 @@ const metrics: EnvironmentalMetric[] = [
   {
     label: "Paris alignment",
     value: "Article 6",
-    title: "Cross-Border Trading",
+    title: "Article 6 Alignment",
     description:
-      "Structured internationally transferred mitigation outcomes backing regional NDC commitments.",
+      "Structured mitigation outcomes aligned with Article 6 standards and Zimbabwe's national NDC commitments.",
     icon: Globe2Icon,
   },
   {
@@ -45,7 +45,7 @@ const metrics: EnvironmentalMetric[] = [
     value: "Multi-MWh",
     title: "Certified Clean Power",
     description:
-      "Monetized high-yield generation volume across utility and C&I installations in Southern Africa.",
+      "Monetized high-yield generation volume across utility and C&I installations in Zimbabwe.",
     icon: ZapIcon,
   },
 ];

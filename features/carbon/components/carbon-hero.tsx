@@ -9,7 +9,7 @@ export function CarbonHero() {
   return (
     <PageHero
       image="/images/carbon-hero-landscape.jpg"
-      imageAlt="Utility-scale solar photovoltaic array set within a misty Southern African savanna landscape at twilight."
+      imageAlt="Utility-scale solar photovoltaic array set within a misty Zimbabwean landscape at twilight."
       priority
       size="division"
       scrim="emerald"
@@ -20,7 +20,7 @@ export function CarbonHero() {
         { label: "Samansco Carbon" },
       ]}
       title="Turning Clean Energy Into Verified Carbon Value."
-      description="Samansco Carbon originates, certifies, and monetizes high-integrity I-RECs and verified carbon credits from African clean energy infrastructure."
+      description="Samansco Carbon originates, certifies, and monetizes high-integrity I-RECs and verified carbon credits from Zimbabwean clean energy infrastructure."
       actions={
         <HeroSplitAction
           href="#portfolio"

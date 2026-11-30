@@ -11,7 +11,7 @@ const companies = [
       "Founding operating company focused on comprehensive solar EPC, heavy equipment distribution, and critical NGO and community water and power infrastructure.",
     capabilities: [
       "Tier-1 PV & Hybrid Battery Storage Architecture",
-      "Regional Logistics Hub & Direct Factory Supply Lines",
+      "Harare Logistics Hub & Direct Factory Supply Lines",
     ],
     href: "/industries",
     ctaLabel: "View Samansco Industries",
@@ -26,9 +26,9 @@ const companies = [
     accent: "charcoal" as const,
     name: "Samansco Energy",
     description:
-      "Commercial power utility layer executing long-term commercial and industrial PPAs, wholesale power trading across the Southern African Power Pool (SAPP), and Virtual Power Plant aggregation.",
+      "Commercial power utility layer executing long-term commercial and industrial PPAs, electricity retail, and wholesale power trading via the Southern African Power Pool (SAPP).",
     capabilities: [
-      "Licensed Regional Electricity Wheeling & Retail",
+      "Licensed National Electricity Wheeling & Retail",
       "Multi-Megawatt Industrial PPA Structuring",
     ],
     href: "/energy",
@@ -36,7 +36,7 @@ const companies = [
     icon: BoltIcon,
     image: "/images/energy-hero-substation.jpg",
     imageAlt:
-      "High-voltage regional transmission substation and power corridors at twilight.",
+      "High-voltage transmission substation and power corridors at twilight.",
   },
   {
     subtitle: "Since 2013 · 24/7 asset monitoring",
@@ -69,9 +69,9 @@ const companies = [
     href: "/carbon",
     ctaLabel: "View Samansco Carbon",
     icon: LeafIcon,
-    image: "/images/carbon-hero-landscape.jpg",
+    image: "/images/solar-lights.jpeg",
     imageAlt:
-      "Utility-scale solar array across Southern African savanna at dawn.",
+      "Solar lighting and renewable infrastructure deployed in Zimbabwe.",
   },
 ];
 

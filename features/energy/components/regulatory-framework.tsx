@@ -4,13 +4,10 @@ const marketBodies = [
   { short: "ZERA", name: "Zimbabwe Energy Regulatory Authority" },
   { short: "ZETDC", name: "Transmission & Distribution Co." },
   { short: "SAPP", name: "Southern African Power Pool" },
-  { short: "EAPP", name: "Eastern Africa Power Pool" },
-  { short: "NeedEnergy", name: "Algorithmic Grid Software" },
-  { short: "SADC RERA", name: "Regional Energy Regulators" },
 ];
 
 /**
- * Regulatory and market-clearing framework: six counterparties, laid out as a
+ * Regulatory and market-clearing framework: three counterparties, laid out as a
  * hairline register across the page.
  */
 export function RegulatoryFramework() {
@@ -26,7 +23,7 @@ export function RegulatoryFramework() {
           </span>
         </div>
 
-        <ul className="grid grid-cols-2 gap-px overflow-clip border border-hairline bg-hairline md:grid-cols-3 lg:grid-cols-6">
+        <ul className="grid grid-cols-1 gap-px overflow-clip border border-hairline bg-hairline sm:grid-cols-3">
           {marketBodies.map((body) => (
             <li
               key={body.short}

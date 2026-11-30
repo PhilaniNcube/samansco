@@ -38,6 +38,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { headOffice } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { submitIndustriesEnquiry } from "../industries-enquiry-actions";
 import { industriesEnquiryTypes } from "../industries-enquiry-options";
@@ -137,14 +138,14 @@ export function EnquiryCta() {
                 331 Samora Machel Avenue, Eastlea, Harare
               </span>
               <a
-                href="tel:+263242480484"
+                href={headOffice.phoneHref}
                 className="type-body-sm flex items-center gap-2 transition-colors hover:text-white tabular-nums"
               >
                 <PhoneIcon
                   aria-hidden="true"
                   className="size-4 shrink-0 text-brand-tint"
                 />
-                +263 242 480484
+                {headOffice.phone}
               </a>
               <a
                 href="mailto:industries@samansco.com"
@@ -453,7 +454,7 @@ export function EnquiryCta() {
           <span aria-hidden="true" className="size-1 rounded-full bg-white/25" />
           <span>ISO 9001 compliant</span>
           <span aria-hidden="true" className="size-1 rounded-full bg-white/25" />
-          <span>SADC regional clearance</span>
+          <span>Harare central warehousing</span>
         </div>
       </div>
     </Section>

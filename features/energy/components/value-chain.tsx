@@ -39,7 +39,7 @@ const steps: ChainStep[] = [
     subtitle: "Samansco Energy & Carbon · Active utility engine",
     title: "Commercial Dispatch & Environmental Monetization",
     description:
-      "Clean kWh aggregated and wheeled to high-demand corporate off-takers via Samansco Energy trading, while Samansco Carbon audits, issues, and monetizes certified I-RECs on regional environmental exchanges.",
+      "Clean kWh wheeled to high-demand corporate off-takers in Zimbabwe via Samansco Energy trading, while Samansco Carbon audits, issues, and monetizes certified I-RECs on environmental registries.",
     metaLabel: "Realization",
     metaValue: "Firm power delivery + verifiable I-RECs",
     icon: CpuIcon,

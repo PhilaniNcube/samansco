@@ -11,11 +11,11 @@ export function ResourceAdvantage() {
       <div className="shell section-y">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <SectionHeading title="Why Africa's Energy Transition Matters" />
+            <SectionHeading title="Why Zimbabwe's Energy Transition Matters" />
 
             <div className="mbs-6 flex max-w-[65ch] flex-col gap-4">
               <p className="type-body-md leading-relaxed text-muted-foreground">
-                Southern Africa boasts some of the most concentrated solar
+                Zimbabwe boasts some of the most concentrated solar
                 irradiance levels globally. According to World Bank and ESMAP
                 Global Solar Atlas metrics, Zimbabwe registers an average
                 photovoltaic solar resource of{" "}
@@ -30,7 +30,7 @@ export function ResourceAdvantage() {
                 Through decentralized, resilient microgrids and interconnected
                 trading networks, Samansco Group converts raw radiant capacity
                 into dispatchable, cost-effective baseline power that fuels
-                manufacturing, heavy agriculture, and continental economic
+                manufacturing, heavy agriculture, and national economic
                 autonomy.
               </p>
             </div>
@@ -55,7 +55,7 @@ export function ResourceAdvantage() {
                   SAPP Synchronized
                 </dd>
                 <dd className="type-body-sm text-muted-foreground">
-                  Cross-border power trading alignment
+                  Wholesale power trading alignment
                 </dd>
               </div>
             </dl>

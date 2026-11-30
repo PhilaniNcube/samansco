@@ -16,13 +16,13 @@ export function GridStatus() {
 
           <div className="flex items-center py-4 sm:col-span-5 sm:px-6 sm:py-5">
             <p className="type-headline-sm text-balance text-white">
-              330kV Regional Transmission Corridor
+              330kV National Transmission Corridor
             </p>
           </div>
 
           <div className="flex items-center py-4 sm:col-span-3 sm:justify-end sm:py-5 sm:pl-6">
             <span className="type-code inline-flex items-center gap-2 rounded bg-brand-deep px-2.5 py-1 font-medium text-white">
-              LIVE VPP
+              GRID SYNC
             </span>
           </div>
         </div>

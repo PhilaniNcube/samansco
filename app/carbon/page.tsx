@@ -10,7 +10,7 @@ import { CarbonYieldModel } from "@/features/carbon/components/carbon-yield-mode
 export const metadata: Metadata = {
   title: "Carbon · I-RECs, Verified Carbon Credits & ESG Advisory",
   description:
-    "Samansco Carbon originates, certifies, and monetizes high-integrity I-RECs and verified carbon credits from African clean energy infrastructure.",
+    "Samansco Carbon originates, certifies, and monetizes high-integrity I-RECs and verified carbon credits from Zimbabwean clean energy infrastructure.",
 };
 
 export default function CarbonPage() {

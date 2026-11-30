@@ -20,7 +20,7 @@ export function IndustriesHero() {
         { label: "Samansco Industries" },
       ]}
       title="Turnkey Solar EPC, Equipment Supply and Water Systems."
-      description="Samansco Industries delivers utility and commercial solar engineering, direct factory distribution, and community water infrastructure across 15+ African markets."
+      description="Samansco Industries delivers utility and commercial solar engineering, direct factory distribution, and community water infrastructure across Zimbabwe."
       actions={
         <HeroSplitAction
           href="#epc-inquiry"

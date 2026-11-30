@@ -15,15 +15,15 @@ const metrics: Metric[] = [
     note: "Founded in Zimbabwe with over 40 years of engineering delivery.",
   },
   {
-    label: "Regional impact",
+    label: "National impact",
     value: "55,000+",
-    note: "Solar installations delivered across 15+ African countries.",
+    note: "Solar installations delivered across Zimbabwe.",
     accent: true,
   },
   {
     label: "Installed generation",
     value: "20+ MW",
-    note: "Solar panels supplied and integrated across SADC.",
+    note: "Solar panels supplied and integrated nationwide.",
   },
   {
     label: "Group portfolio",

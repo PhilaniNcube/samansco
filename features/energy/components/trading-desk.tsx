@@ -27,6 +27,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { headOffice } from "@/lib/site";
 import { submitTradingEnquiry } from "../trading-enquiry-actions";
 import { baseloadOptions } from "../trading-enquiry-options";
 import {
@@ -39,8 +40,8 @@ import { initialTradingEnquiryState } from "../trading-enquiry-state";
 const contactChannels = [
   {
     label: "Direct utility desk",
-    value: "+263 242 480484",
-    href: "tel:+263242480484",
+    value: headOffice.phone,
+    href: headOffice.phoneHref,
     icon: PhoneIcon,
   },
   {

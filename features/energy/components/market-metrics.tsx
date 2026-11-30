@@ -16,9 +16,9 @@ type MarketMetric = {
 
 const metrics: MarketMetric[] = [
   {
-    label: "Regional interconnect",
-    value: "SAPP & EAPP Synchronized",
-    note: "Active bilateral trading protocols executing cross-border high-voltage electricity wheeling across the 330kV Southern African transmission corridor.",
+    label: "Grid interconnect",
+    value: "SAPP Synchronized",
+    note: "Active bilateral trading protocols executing high-voltage electricity wheeling across Zimbabwe's 330kV transmission network.",
     icon: ArrowLeftRightIcon,
   },
   {

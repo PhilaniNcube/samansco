@@ -6,7 +6,7 @@ import { MaintenanceHero } from "@/features/maintenance/components/maintenance-h
 import { TechnologyCollaborators } from "@/features/maintenance/components/technology-collaborators";
 
 const description =
-  "Samansco Maintenance is a standalone Operations & Maintenance (O&M) company dedicated to caring for 20- to 25-year utility-scale and commercial & industrial solar and battery energy storage assets across Southern Africa.";
+  "Samansco Maintenance is a standalone Operations & Maintenance (O&M) company dedicated to caring for 20- to 25-year utility-scale and commercial & industrial solar and battery energy storage assets across Zimbabwe.";
 
 export const metadata: Metadata = {
   title: {

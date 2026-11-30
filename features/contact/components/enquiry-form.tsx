@@ -535,7 +535,7 @@ export function EnquiryForm() {
         </div>
 
         <p className="type-body-sm mbs-6 border-t border-hairline pbs-4 text-muted-foreground">
-          ZERA Licence No. 0422/GEN · SADC regional desk · ISO 9001 &amp; ISO
+          ZERA Licence No. 0422/GEN · Harare headquarters · ISO 9001 &amp; ISO
           14001 compliant
         </p>
       </div>

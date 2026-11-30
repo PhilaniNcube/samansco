@@ -12,6 +12,7 @@ import {
   Text,
 } from "@react-email/components";
 import type { ReactNode } from "react";
+import { headOffice } from "@/lib/site";
 
 /**
  * Shared chrome for transactional mail. Inline styles only: email clients
@@ -37,7 +38,7 @@ const display = `'Space Grotesk', ${sans}`;
 export const siteDetails = {
   name: "Samansco Group",
   address: "331 Samora Machel Avenue, Eastlea, Harare, Zimbabwe",
-  phone: "+263 242 442645-7",
+  phone: headOffice.phone,
   email: "info@samansco.com",
   licence: "ZERA Licence No. 0422/GEN · ISO 9001 & ISO 14001 compliant",
 } as const;

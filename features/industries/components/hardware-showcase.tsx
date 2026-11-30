@@ -29,7 +29,7 @@ const hardwareItems: HardwareItem[] = [
     imageAlt:
       "Front view of the Sigenergy bi-directional EVDC fast-charging module integrated with a storage stack.",
     plate: "light",
-    name: "Sigenergy EVDC Fast-Charging Stack",
+    name: "Sigenergy Fast-Charging Stack",
     description:
       "Direct DC-coupled electric vehicle charging module drawing straight from PV arrays and battery storage without redundant AC conversion losses.",
     spec: "Bi-directional DC fast-charging module",
@@ -44,26 +44,26 @@ const hardwareItems: HardwareItem[] = [
       "Commercial fleet and workplace AC EVSE designed for automated solar-surplus charging, dynamic load balancing, and RFID access control.",
     spec: "Solar-surplus commercial fleet EVSE",
   },
-  {
-    image: "/images/tbb-riio-sun-ii-white.webp",
-    imageAlt:
-      "Angled front view of the TBB Power RiiO Sun II hybrid inverter unit.",
-    plate: "light",
-    name: "TBB Power RiiO Sun II All-in-One",
-    description:
-      "Rugged off-grid and hybrid inverter-charger built with high surge-handling capability for clinics, remote boreholes, and mission-critical loads.",
-    spec: "High-surge off-grid & hybrid inverter",
-  },
-  {
-    image: "/images/tbb-gs5s-battery-stack.webp",
-    imageAlt:
-      "Three-tier stack of TBB Power GS5S rack-mounted lithium battery modules.",
-    plate: "dark",
-    name: "TBB Power GS5S Rack Lithium Stack",
-    description:
-      "Modular 48V LiFePO4 rack-mount energy storage bank offering parallel expandability, active BMS telemetry, and long cycle life.",
-    spec: "Modular 48V LiFePO4 rack-mount bank",
-  },
+  // {
+  //   image: "/images/tbb-riio-sun-ii-white.webp",
+  //   imageAlt:
+  //     "Angled front view of the TBB Power RiiO Sun II hybrid inverter unit.",
+  //   plate: "light",
+  //   name: "TBB Power RiiO Sun II All-in-One",
+  //   description:
+  //     "Rugged off-grid and hybrid inverter-charger built with high surge-handling capability for clinics, remote boreholes, and mission-critical loads.",
+  //   spec: "High-surge off-grid & hybrid inverter",
+  // },
+  // {
+  //   image: "/images/tbb-gs5s-battery-stack.webp",
+  //   imageAlt:
+  //     "Three-tier stack of TBB Power GS5S rack-mounted lithium battery modules.",
+  //   plate: "dark",
+  //   name: "TBB Power GS5S Rack Lithium Stack",
+  //   description:
+  //     "Modular 48V LiFePO4 rack-mount energy storage bank offering parallel expandability, active BMS telemetry, and long cycle life.",
+  //   spec: "Modular 48V LiFePO4 rack-mount bank",
+  // },
   {
     image: "/images/eastron-sdm630-energy-meter.webp",
     imageAlt:
@@ -102,12 +102,12 @@ export function HardwareShowcase() {
             className="max-w-2xl"
           />
           <p className="type-body-md max-w-[42ch] leading-relaxed text-muted-foreground">
-            Authorized SADC distribution inventory backed by local engineering
+            Authorized Zimbabwe distribution inventory backed by local engineering
             support, factory warranty administration, and spares availability.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {hardwareItems.map((item) => (
             <article
               key={item.name}
@@ -134,7 +134,7 @@ export function HardwareShowcase() {
 
               <div className="flex flex-1 flex-col p-6">
                 <h3 className="type-headline-sm text-ink">{item.name}</h3>
-                <p className="type-body-md mbs-2 leading-relaxed text-muted-foreground">
+                <p className="type-body-sm mbs-2 leading-relaxed text-muted-foreground">
                   {item.description}
                 </p>
 

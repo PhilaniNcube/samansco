@@ -1,7 +1,6 @@
 import {
   ArrowLeftRightIcon,
   BadgeCheckIcon,
-  CpuIcon,
   FileSignatureIcon,
   TrendingUpIcon,
 } from "lucide-react";
@@ -36,14 +35,14 @@ const capabilities: CapabilityBlockProps[] = [
   {
     icon: ArrowLeftRightIcon,
     title: "Wholesale Energy Trading & Grid Wheeling",
-    subtitle: "Southern African Power Pool (SAPP) interconnection",
+    subtitle: "Zimbabwe transmission wheeling & SAPP participation",
     description:
-      "Bilateral energy trading contracts and market participation across the Southern African Power Pool (SAPP) day-ahead and intra-day markets, coordinating directly with national transmission utilities.",
+      "Bilateral energy trading contracts and market participation on the Southern African Power Pool (SAPP) day-ahead and intra-day markets, coordinating directly with Zimbabwe's national transmission utility.",
     capabilities: [
-      "Cross-border transmission capacity allocation and corridor access",
-      "High-voltage grid wheeling coordination with ZETDC & Eskom systems",
+      "Transmission capacity allocation and grid corridor access across Zimbabwe",
+      "High-voltage grid wheeling coordination with ZETDC transmission systems",
       "Arbitrage & reserve margin balancing on Day-Ahead Markets (DAM)",
-      "SADC regional power flow optimization across interconnectors",
+      "Power flow optimization across Zimbabwe's interconnected substations",
     ],
     metaLabel: "Voltage",
     metaValue: "33kV to 400kV",
@@ -51,32 +50,12 @@ const capabilities: CapabilityBlockProps[] = [
     statusIcon: BadgeCheckIcon,
     image: "/images/energy-hero-substation.jpg",
     imageAlt:
-      "High-voltage transmission substation and power corridors interconnecting the Southern African Power Pool.",
-  },
-  {
-    icon: CpuIcon,
-    title: "Virtual Power Plant & Asset Aggregation",
-    subtitle: "Automated cloud dispatch and smart reserve balancing",
-    description:
-      "Next-generation aggregation of decentralized solar PV, Battery Energy Storage Systems (BESS), hydro, and flexible commercial loads into a unified dispatchable digital utility fleet.",
-    capabilities: [
-      "Real-time frequency response, spinning reserve & peak shaving",
-      "AI-assisted algorithmic dispatch integrated with NeedEnergy grid APIs",
-      "Ancillary stability services contracted to national transmission operators",
-      "Monetization of idle distributed commercial battery reserves",
-    ],
-    metaLabel: "Intelligence",
-    metaValue: "NeedEnergy",
-    status: "Digital dispatch",
-    statusIcon: CpuIcon,
-    image: "/images/installation.webp",
-    imageAlt:
-      "Grid-synchronized battery energy storage stacks and switchgear inside a commercial plant room.",
+      "High-voltage transmission substation and power corridors serving Zimbabwe's national grid.",
   },
 ];
 
 /**
- * Commercial utility framework: the three contractual and dispatch scopes that
+ * Commercial utility framework: the two contractual and trading scopes that
  * define Samansco Energy's revenue engine.
  */
 export function CommercialFramework() {
@@ -90,7 +69,7 @@ export function CommercialFramework() {
         <div className="mbe-10 flex flex-col gap-6 border-b border-hairline/60 pbe-8 md:flex-row md:items-end md:justify-between">
           <SectionHeading
             title="Institutional Energy Operations"
-            description="De-risking corporate energy consumption and optimizing utility-scale generation through structured power contracts and software-defined dispatch."
+            description="De-risking corporate energy consumption and optimizing utility-scale generation through structured power contracts and high-voltage grid wheeling."
             className="max-w-2xl"
           />
           <div className="shrink-0">
@@ -98,7 +77,7 @@ export function CommercialFramework() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
           {capabilities.map((capability) => (
             <CapabilityBlock key={capability.title} {...capability} />
           ))}

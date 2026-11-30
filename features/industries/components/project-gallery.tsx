@@ -1,15 +1,23 @@
 import Image from "next/image";
 import { Section, SectionHeading } from "@/components/samansco/section";
+import { cn } from "@/lib/utils";
 
 type ProjectCase = {
   title: string;
   detail: string;
 };
 
+type ProjectMedia = {
+  src: string;
+  alt: string;
+  className?: string;
+};
+
 type Project = {
   image: string;
   imageAlt: string;
   imageClassName?: string;
+  supportingImages?: ProjectMedia[];
   impactSummary: string;
   title: string;
   description: string;
@@ -18,10 +26,20 @@ type Project = {
 
 const projects: Project[] = [
   {
-    image: "/images/food-security.jpg",
+    image: "/images/oxfam-3.webp",
     imageAlt:
-      "Utility-scale ground-mounted solar photovoltaic array across Southern African savanna.",
-    imageClassName: "object-top",
+      "Elevated steel tower holding five Oxfam-branded green bulk water storage tanks installed for a rural community water scheme.",
+    imageClassName: "object-[50%_40%]",
+    supportingImages: [
+      {
+        src: "/images/oxfam-2.webp",
+        alt: "Oxfam community water tap stand reading 'Providing Clean and Safe Water for the People of Kabanana West' with twin brass taps.",
+      },
+      {
+        src: "/images/oxfam.webp",
+        alt: "Elevated solar photovoltaic array powering an Oxfam-branded community borehole pump house.",
+      },
+    ],
     impactSummary: "500,000+ people reached · Operating continuously",
     title: "Clean Water & Food Security Infrastructure",
     description:
@@ -66,7 +84,7 @@ const projects: Project[] = [
       {
         title: "WHO Cold-Chain Preservation",
         detail:
-          "Zero-failure vaccine refrigeration solar power systems across 22 isolated regional mission healthcare clinics.",
+          "Zero-failure vaccine refrigeration solar power systems across 22 isolated rural mission healthcare clinics.",
       },
     ],
   },
@@ -74,7 +92,7 @@ const projects: Project[] = [
     image: "/images/varsity.webp",
     imageAlt:
       "Varsity Heights student housing complex with Samansco field service vans parked outside.",
-    impactSummary: "35+ MW regionally · Utility and commercial",
+    impactSummary: "35+ MW nationwide · Utility and commercial",
     title: "Civic & Commercial Infrastructure",
     description:
       "Delivering high-visibility urban illumination, institutional hybrid architectures, and diplomatic estate microgrid installations.",
@@ -111,7 +129,7 @@ export function ProjectGallery() {
     >
       <div className="shell section-y">
         <div className="mbe-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between lg:mbe-12">
-          <SectionHeading title="Proven Delivery Across Southern Africa" />
+          <SectionHeading title="Proven Delivery Across Zimbabwe" />
           <p className="type-body-sm text-muted-foreground">
             Over four decades of operational deployments
           </p>
@@ -123,18 +141,35 @@ export function ProjectGallery() {
               key={project.title}
               className="grid grid-cols-1 items-start gap-8 border-t border-hairline py-10 lg:grid-cols-12 lg:gap-12 lg:py-12"
             >
-              <div className="relative aspect-[16/10] is-full overflow-clip border border-hairline bg-ink lg:col-span-5">
-                <Image
-                  src={project.image}
-                  alt={project.imageAlt}
-                  fill
-                  sizes="(min-width: 1024px) 40vw, 100vw"
-                  className={
-                    project.imageClassName
-                      ? `object-cover ${project.imageClassName}`
-                      : "object-cover"
-                  }
-                />
+              <div className="flex flex-col gap-3 lg:col-span-5">
+                <div className="relative aspect-[16/10] is-full overflow-clip border border-hairline bg-ink">
+                  <Image
+                    src={project.image}
+                    alt={project.imageAlt}
+                    fill
+                    sizes="(min-width: 1024px) 40vw, 100vw"
+                    className={cn("object-cover", project.imageClassName)}
+                  />
+                </div>
+
+                {project.supportingImages?.length ? (
+                  <div className="grid grid-cols-2 gap-3">
+                    {project.supportingImages.map((media) => (
+                      <div
+                        key={media.src}
+                        className="relative aspect-[4/3] is-full overflow-clip border border-hairline bg-ink"
+                      >
+                        <Image
+                          src={media.src}
+                          alt={media.alt}
+                          fill
+                          sizes="(min-width: 1024px) 20vw, 50vw"
+                          className={cn("object-cover", media.className)}
+                        />
+                      </div>
+                    ))}
+                  </div>
+                ) : null}
               </div>
 
               <div className="flex flex-col lg:col-span-7">

@@ -34,7 +34,7 @@ function ContactRow({ icon: Icon, label, children }: ContactRowProps) {
 }
 
 /**
- * Executive head office card: physical address, landlines, commercial
+ * Executive head office card: physical address, telephone, commercial
  * WhatsApp desks, official inbox and operating hours for the Harare HQ.
  */
 export function ExecutiveHeadOffice() {
@@ -76,15 +76,18 @@ export function ExecutiveHeadOffice() {
           </address>
         </ContactRow>
 
-        <ContactRow icon={PhoneIcon} label="Landline telecommunications">
-          <span className="type-body-sm font-medium text-ink tabular-nums">
+        <ContactRow icon={PhoneIcon} label="Telephone">
+          <a
+            href={headOffice.phoneHref}
+            className="type-body-sm inline-block py-0.5 font-medium text-ink transition-colors hover:text-brand-deep tabular-nums"
+          >
             {headOffice.phone}
-          </span>
+          </a>
         </ContactRow>
 
         <ContactRow
           icon={SmartphoneIcon}
-          label="Direct mobile & WhatsApp commercial desk"
+          label="WhatsApp commercial desk"
         >
           <a
             href="https://wa.me/263712600245"
@@ -92,7 +95,7 @@ export function ExecutiveHeadOffice() {
             rel="noopener noreferrer"
             className="type-body-sm inline-block py-0.5 font-medium text-brand-deep transition-colors hover:text-brand-strong hover:underline tabular-nums"
           >
-            +263 712 600 245
+            {headOffice.phone}
           </a>
         </ContactRow>
 

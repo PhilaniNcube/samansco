@@ -44,13 +44,13 @@ const pillars: Pillar[] = [
   },
   {
     title: "Quality & Environmental Integrity",
-    body: "Strict alignment with ISO 9001 (Quality Management) and ISO 14001 (Environmental Stewardship) global standards. Our end-of-life solar panel and lithium-ion battery lifecycle protocols safeguard workers, host communities, and fragile Southern African ecosystems.",
+    body: "Strict alignment with ISO 9001 (Quality Management) and ISO 14001 (Environmental Stewardship) global standards. Our end-of-life solar panel and lithium-ion battery lifecycle protocols safeguard workers, host communities, and Zimbabwe's natural ecosystems.",
     statLabel: "Environmental ISO",
     statValue: "ISO 14001 / 9001",
     icon: LeafIcon,
     image: "/images/carbon-hero-landscape.jpg",
     imageAlt:
-      "Clean solar generation integrated with the Southern African landscape.",
+      "Clean solar generation integrated with the Zimbabwean landscape.",
     anchor: "quality",
   },
 ];

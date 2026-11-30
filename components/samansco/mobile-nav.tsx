@@ -67,7 +67,7 @@ export function MobileNav({ transparent = false }: { transparent?: boolean }) {
             Contact Group HQ
           </Link>
           <p className="type-body-sm mbs-4 text-muted-foreground">
-            Operating across Southern Africa since 1982.
+            Operating in Zimbabwe since 1982.
           </p>
         </div>
       </DialogContent>

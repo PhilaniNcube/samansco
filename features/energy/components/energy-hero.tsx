@@ -9,7 +9,7 @@ export function EnergyHero() {
   return (
     <PageHero
       image="/images/energy-storage.webp"
-      imageAlt="High-voltage 330kV electrical substation and steel transmission towers across Southern African hills at blue-hour dusk."
+      imageAlt="High-voltage 330kV electrical substation and steel transmission towers in Zimbabwe at blue-hour dusk."
       priority
       size="division"
       scrim="deep"
@@ -19,8 +19,8 @@ export function EnergyHero() {
         { label: "Samansco Group", href: "/" },
         { label: "Samansco Energy" },
       ]}
-      title="Energy Trading, Electricity Retail & Virtual Power Plants."
-      description="Samansco Energy structures institutional PPAs, cross-border SAPP electricity wheeling, and dispatchable capacity through cloud-managed Virtual Power Plants."
+      title="Energy Trading and Electricity Retail"
+      description="Samansco Energy structures institutional PPAs and SAPP electricity wheeling across Zimbabwe."
       actions={
         <HeroSplitAction
           href="#trading-inquiry"

@@ -33,9 +33,8 @@ export function EnergyEngagement() {
 
               <p className="type-body-md mbs-4 max-w-[65ch] leading-relaxed text-white/85">
                 Connect with our power trading desk and commercial PPA
-                structuring directors in Harare and Johannesburg to evaluate
-                your grid connection, off-take profile, or dispatchable
-                capacity.
+                structuring directors in Harare to evaluate your grid
+                connection, off-take profile, or wheeling capacity.
               </p>
 
               <p className="type-body-sm mbs-5 flex items-start gap-2 text-white/80">
@@ -44,7 +43,7 @@ export function EnergyEngagement() {
                   className="mbs-0.5 size-4 shrink-0 text-brand-soft"
                 />
                 Inquiries welcome from licensed IPPs, C&amp;I heavy consumers,
-                and regional transmission operators.
+                and institutional off-takers in Zimbabwe.
               </p>
             </div>
 

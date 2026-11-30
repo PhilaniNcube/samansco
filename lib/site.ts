@@ -19,7 +19,7 @@ export const divisions: Division[] = [
     name: "Samansco Energy",
     shortName: "Energy",
     chip: "UTILITY & TRADING",
-    summary: "PPAs, SAPP wholesale trading and Virtual Power Plants.",
+    summary: "Institutional PPAs, electricity retail and SAPP wholesale trading.",
   },
   {
     href: "/maintenance",
@@ -46,6 +46,7 @@ export const headOffice = {
   street: "331 Samora Machel Avenue",
   suburb: "Eastlea, Harare",
   country: "Zimbabwe",
-  phone: "+263 242 480484",
+  phone: "+263 712 600245",
+  phoneHref: "tel:+263712600245",
   email: "info@samansco.com",
 };

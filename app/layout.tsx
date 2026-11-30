@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s · Samansco Group",
   },
   description:
-    "A vertically integrated renewable energy and electricity group shaping Africa's clean energy future through heavy infrastructure execution, commercial power trading, and enduring operational stewardship.",
+    "A vertically integrated renewable energy and electricity group shaping Zimbabwe's clean energy future through heavy infrastructure execution, commercial power trading, and enduring operational stewardship.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

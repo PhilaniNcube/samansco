@@ -24,7 +24,7 @@ export function SiteFooter() {
             />
             <p className="type-body-sm mbs-5 max-w-[38ch] leading-relaxed text-white/75">
               A vertically integrated renewable energy and electricity group
-              shaping Africa&apos;s clean energy future since 1982.
+              shaping Zimbabwe&apos;s clean energy future since 1982.
             </p>
           </div>
 
@@ -92,7 +92,7 @@ export function SiteFooter() {
 
         <div className="type-body-sm flex flex-col gap-3 pbs-6 text-white/70 sm:flex-row sm:items-center sm:justify-between">
           <p>© Samansco Group. Operating since 1982.</p>
-          <p>Regional utility licensed operator</p>
+          <p>ZERA licensed utility operator</p>
         </div>
       </div>
     </footer>

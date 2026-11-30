@@ -2,6 +2,7 @@ import { ArrowRightIcon, MailIcon, PhoneIcon } from "lucide-react";
 import Link from "next/link";
 import { Section } from "@/components/samansco/section";
 import { Button } from "@/components/ui/button";
+import { headOffice } from "@/lib/site";
 
 /**
  * Closing engagement band: long-term asset stewardship statement, direct O&M
@@ -42,7 +43,7 @@ export function MaintenanceCta() {
 
               <div className="mbs-4 divide-y divide-white/10 border-y border-white/10">
                 <a
-                  href="tel:+263242480484"
+                  href={headOffice.phoneHref}
                   className="flex items-center justify-between gap-3 py-3 transition-colors hover:text-white"
                 >
                   <span className="flex min-w-0 items-center gap-2.5">
@@ -51,7 +52,7 @@ export function MaintenanceCta() {
                       className="size-4 shrink-0 text-brand-tint"
                     />
                     <span className="type-body-sm truncate text-white tabular-nums">
-                      +263 242 480484
+                      {headOffice.phone}
                     </span>
                   </span>
                   <span className="type-body-sm text-white/75">
