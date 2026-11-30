@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import { GoogleTagManager } from "@next/third-parties/google";
 import { Inter, Space_Grotesk } from "next/font/google";
+import { GtmPageView } from "@/components/gtm-page-view";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { GTM_ID } from "@/lib/gtm";
 import "./globals.css";
 
 const inter = Inter({
@@ -32,7 +36,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       data-scroll-behavior="smooth"
       className={`${inter.variable} ${spaceGrotesk.variable} h-full antialiased`}
     >
+      {GTM_ID ? <GoogleTagManager gtmId={GTM_ID} /> : null}
       <body className="flex min-h-full flex-col bg-background text-foreground">
+        {GTM_ID ? (
+          <Suspense fallback={null}>
+            <GtmPageView />
+          </Suspense>
+        ) : null}
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />
