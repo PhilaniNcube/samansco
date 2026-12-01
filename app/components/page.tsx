@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   title: "Components",
   description:
     "shadcn-styled wrappers around UI SDK behaviors: buttons, fields, selects, dialogs, tabs, tooltips, and accordions.",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default function ComponentsPage() {

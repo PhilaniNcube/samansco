@@ -4,13 +4,14 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       // Core legacy samansco.com pages -> Samansco Industries or Contact
-      { source: "/about-us", destination: "/samansco-industries", permanent: true },
-      { source: "/projects", destination: "/samansco-industries", permanent: true },
-      { source: "/projects/:path*", destination: "/samansco-industries", permanent: true },
-      { source: "/products-catalog", destination: "/samansco-industries", permanent: true },
-      { source: "/products-catalog/:path*", destination: "/samansco-industries", permanent: true },
-      { source: "/product-category/:path*", destination: "/samansco-industries", permanent: true },
-      { source: "/wp-content/uploads/:path*", destination: "/samansco-industries", permanent: true },
+      { source: "/samansco-industries", destination: "/industries", permanent: true },
+      { source: "/about-us", destination: "/industries", permanent: true },
+      { source: "/projects", destination: "/industries", permanent: true },
+      { source: "/projects/:path*", destination: "/industries", permanent: true },
+      { source: "/products-catalog", destination: "/industries", permanent: true },
+      { source: "/products-catalog/:path*", destination: "/industries", permanent: true },
+      { source: "/product-category/:path*", destination: "/industries", permanent: true },
+      { source: "/wp-content/uploads/:path*", destination: "/industries", permanent: true },
 
       // Retired news/blog & Sales Agent sign-up funnel
       { source: "/latest-news", destination: "/", permanent: true },
@@ -19,8 +20,8 @@ const nextConfig: NextConfig = {
       { source: "/contact-us", destination: "/contact", permanent: true },
 
       // Malformed relative .html footer links from old WordPress site
-      { source: "/:path*/:file(.*\\.html)", destination: "/samansco-industries", permanent: true },
-      { source: "/:file(.*\\.html)", destination: "/samansco-industries", permanent: true },
+      { source: "/:path*/:file(.*\\.html)", destination: "/industries", permanent: true },
+      { source: "/:file(.*\\.html)", destination: "/industries", permanent: true },
     ];
   },
   /* config options here */

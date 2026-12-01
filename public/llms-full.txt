@@ -1,0 +1,73 @@
+# Samansco Group — Complete Technical & Corporate Reference
+
+> A vertically integrated renewable energy and electricity group shaping Zimbabwe's clean energy future since 1982 through heavy infrastructure execution, commercial power trading, enduring operational stewardship, and verified environmental commodities.
+
+## Group Overview & Key Facts
+
+- **Name**: Samansco Group
+- **Headquarters**: 331 Samora Machel Avenue, Eastlea, Harare, Zimbabwe
+- **GPS Coordinates**: 17°49'32.6"S 31°04'58.2"E (-17.825722, 31.082833)
+- **Founding Heritage**: Operating in Zimbabwe since 1982 (over 40 years of engineering delivery)
+- **National Impact**: 55,000+ solar installations delivered across Zimbabwe
+- **Installed Generation**: 20+ MW of solar panels supplied and integrated nationwide
+- **Portfolio Structure**: 4 independent operating infrastructure entities
+- **Regulatory & Compliance**: ZERA Licensed Utility Operator (ZERA Licence No. 0422/GEN); compliant with Zimbabwe Energy Regulatory Authority (ZERA) and Engineering Council of Zimbabwe standards
+- **Quality, Safety & Environment**: Aligned with ISO 9001 (Quality Management) and ISO 14001 (Environmental Stewardship); >1.8M safe hours with mandatory LOTO and Working at Heights protocols
+- **International Alignment**: UN COP delegation participant; UN Agenda 2030 alignment across SDG 7 (Affordable & Clean Energy), SDG 8 (Decent Work & Economic Growth), SDG 9 (Industry, Innovation & Infrastructure), SDG 11 (Sustainable Cities & Communities), and SDG 13 (Climate Action)
+- **General Contact**: `info@samansco.com` | Tel / WhatsApp commercial desk: `+263 712 600245` | Operating hours: Monday to Friday, 08:00 to 17:00 CAT
+
+---
+
+## Operating Subsidiaries
+
+### 1. Samansco Industries (`https://www.samansco.com/industries`)
+
+- **Legal Entity**: Samansco Industries (Pvt) Ltd (Operating since 1982)
+- **Role**: Founding operating company behind the original Samansco solar brand, focused on heavy EPC, technical equipment distribution, and NGO/community water infrastructure.
+- **Direct Desk**: `industries@samansco.com`
+- **Core Capabilities**:
+  - **Solar Equipment Supply & Technical Distribution**: Wholesale distribution and direct factory warranty coordination across Zimbabwe for Tier-1 monocrystalline PV modules, Gel and Lithium BESS storage banks, commercial hybrid and utility grid-tie inverters, MPPT charge controllers, and certified BOS switchgear, surge suppression, and structural racking from Harare central warehousing.
+  - **EPC & Turnkey Project Delivery**: Complete electrical, structural, and civil engineering delivery for utility-scale, commercial and industrial (C&I), mini-grid, microgrid, telecom base station power nodes, and smart municipal solar street lighting engineered to IEC and ZWS standards.
+  - **NGO & Solar Water Solutions ("Water Is Life")**: Official LORENTZ Premier / Distribution Partner delivering helical rotor deep-well submersible solar pumping systems, rural piped community water schemes, clinic water/power supplies, and agricultural drip irrigation networks.
+- **Direct Factory & OEM Partners**: Huawei, Sigenergy, JA Solar, Chint, Jinko Solar, Trina Solar, Phocos, Victron Energy, Lorentz, Trojan Battery, Arco Battery, BYD Energy, Rebel Energy.
+
+### 2. Samansco Energy (`https://www.samansco.com/energy`)
+
+- **Role**: Commercial utility layer executing long-term commercial and industrial Power Purchase Agreements (PPAs), electricity retail, and wholesale power trading (Operating since 2017).
+- **Direct Desk**: `energy@samansco.com`
+- **Core Capabilities**:
+  - **Direct Electricity Retail & Long-Term PPAs**: Tailored C&I Power Purchase Agreements with 5- to 20-year tenure, zero-Capex off-taker structures, fixed and indexed tariffs, corporate energy cost hedging, and dynamic industrial load profiling for mining and industrial baselines.
+  - **Wholesale Energy Trading & Grid Wheeling**: Bilateral energy trading contracts and Southern African Power Pool (SAPP) day-ahead (DAM) and intra-day market participation, coordinating 33kV to 400kV transmission wheeling across ZETDC substations.
+- **Regulatory & Market Bodies**: ZERA (Zimbabwe Energy Regulatory Authority), ZETDC (Zimbabwe Electricity Transmission & Distribution Co.), SAPP (Southern African Power Pool).
+
+### 3. Samansco Maintenance (`https://www.samansco.com/maintenance`)
+
+- **Role**: Standalone Operations & Maintenance (O&M) entity dedicated to caring for 20- to 25-year utility-scale and C&I solar PV and battery energy storage (BESS) assets across Zimbabwe (Operating since 2013).
+- **Direct Desk**: `maintenance@samansco.com`
+- **Core Capabilities**:
+  - **Utility-Scale & C&I Solar O&M**: Preventive and corrective maintenance contracts backed by 99.4% grid and generation availability SLAs, IV-curve testing, and rapid corrective field dispatch.
+  - **24/7 Asset Monitoring & Optimization**: Continuous SCADA and cloud telemetry, automated fault and alarm triage, string-level anomaly detection, storage dispatch optimization, and monthly performance ratio reporting.
+  - **Drone-Assisted Thermographic Audits**: Radiometric drone infrared inspections aligned with IEC 62446-3 to detect micro-cracks, bypassed diodes, and hotspot anomalies with sub-centimeter GPS accuracy.
+  - **OEM Repairs & Warranty Support**: Authorized local repair center for inverter and BESS bench servicing and factory RMA / warranty claim management.
+
+### 4. Samansco Carbon (`https://www.samansco.com/carbon`)
+
+- **Role**: Environmental commodity and sustainability arm originating, certifying, and monetizing clean energy environmental attributes in Zimbabwe (Operating since 2023).
+- **Direct Desk**: `carbon@samansco.com`
+- **Core Capabilities**:
+  - **Renewable Energy Certificates (I-RECs)**: End-to-end registration, issuance, bilateral transfer, redemption, and retirement via Evident and the I-REC Standard for Scope 2 corporate compliance.
+  - **Carbon Credit Project Development**: Project design, baseline methodology, and third-party auditing for solar microgrids, rural clean water schemes, and energy efficiency programs aligned with Article 6.2 & 6.4, Verra (VCS), and Gold Standard, delivering SDG 6 and SDG 7 co-benefits.
+  - **Carbon Footprinting & ESG Advisory**: GHG Protocol-compliant Scope 1, 2, and 3 footprint audits, IFRS S1/S2 and CSRD disclosure readiness, and Science-Based Targets (SBTi) net-zero transition pathway modeling.
+
+---
+
+## Navigation & Canonical URLs
+
+- Home / Group Overview: `https://www.samansco.com/`
+- Samansco Industries: `https://www.samansco.com/industries`
+- Samansco Energy: `https://www.samansco.com/energy`
+- Samansco Maintenance: `https://www.samansco.com/maintenance`
+- Samansco Carbon: `https://www.samansco.com/carbon`
+- Contact & Corporate Governance: `https://www.samansco.com/contact`
+- Sitemap: `https://www.samansco.com/sitemap.xml`
+- Robots Policy: `https://www.samansco.com/robots.txt`

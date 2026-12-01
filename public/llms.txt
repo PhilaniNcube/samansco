@@ -1,0 +1,19 @@
+# Samansco Group
+
+> A vertically integrated renewable energy and electricity group shaping Zimbabwe's clean energy future since 1982 through solar EPC, commercial power trading, 24/7 asset stewardship, and verified environmental commodities.
+
+Samansco Group operates four independent infrastructure subsidiaries headquartered at 331 Samora Machel Avenue, Eastlea, Harare, Zimbabwe. The group has delivered 55,000+ solar installations and supplied or integrated 20+ MW nationwide, operating as a ZERA licensed utility operator (Licence No. 0422/GEN) aligned with ISO 9001 and ISO 14001 standards.
+
+## Operating Companies & Core Pages
+
+- [Samansco Group Overview](https://www.samansco.com/): Group portfolio, track record since 1982, UN Agenda 2030 SDG alignment, and Harare headquarters.
+- [Samansco Industries](https://www.samansco.com/industries): Founding operating company (`industries@samansco.com`) delivering turnkey solar EPC, direct Tier-1 PV and BESS distribution, and LORENTZ solar water pumping solutions.
+- [Samansco Energy](https://www.samansco.com/energy): Commercial utility and trading arm (`energy@samansco.com`) structuring 5- to 20-year C&I Power Purchase Agreements (PPAs), electricity retail, and SAPP wholesale power trading and ZETDC grid wheeling (33kV–400kV).
+- [Samansco Maintenance](https://www.samansco.com/maintenance): Standalone O&M company (`maintenance@samansco.com`) managing 20- to 25-year utility and C&I solar/BESS assets with 24/7 SCADA telemetry, IEC 62446-3 drone thermography, 99.4% availability SLAs, and OEM warranty repairs.
+- [Samansco Carbon](https://www.samansco.com/carbon): Environmental markets and ESG advisory (`carbon@samansco.com`) originating I-RECs (Evident / I-REC Standard), Article 6 / Verra / Gold Standard carbon credits, and GHG Protocol / IFRS S1–S2 / CSRD / SBTi audits.
+- [Contact & Corporate Governance](https://www.samansco.com/contact): Commercial enquiry routing, Harare HQ details, ZERA regulatory compliance, HSE (>1.8M safe hours), and ISO quality/environmental policies.
+
+## Machine-Readable References
+
+- [Complete Technical Reference (llms-full.txt)](https://www.samansco.com/llms-full.txt): Detailed structured profile of Samansco Group, all four subsidiaries, OEM partners, standards, and contact desks.
+- [XML Sitemap](https://www.samansco.com/sitemap.xml): Canonical index of all public pages.
